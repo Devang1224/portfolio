@@ -162,12 +162,22 @@ export const projects = [
 
 export const experience = [
     {
+        companyName:'WobotAI',
+        years:'<1',
+        position:'Frontend Developer',
+        companyUrl:'https://www.linkedin.com/company/wobot-ai/posts/',
+        duration:'2026-Present',
+        description:'Architected a scalable, multi-tenant analytics layer integrating Segment, Mixpanel, and webhooks across 90+ tracking points. Improved application performance through React Query caching and on-demand data loading, while implementing URL-based state synchronization and deep-linking for admin workflows.',
+        techStack:['ReactJs', 'Typescript']
+    },
+    {
         companyName:'Future Byte Innovations',
         years:'+1',
         position:'Frontend Developer',
         companyUrl:'https://www.linkedin.com/company/future-byte-innovations/posts/?feedView=all',
-        duration:'2024-Present',
+        duration:'2024-2025',
         description:'Contributed to a dynamic CRM platform used by 200+ universities, improving frontend performance by 30% through bundle optimization and lazy-loading. Also developed and launched an esports app on Play Store and App Store, serving 100+ users',
         techStack:['ReactJs', 'NextJs', 'React Native', 'AngularJs', 'Typescript']
-    }
+    },
+    
 ]
